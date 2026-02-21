@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "task_assistant_agent": {
+      "agent_id": "69995fe40ab3a50ca2485452",
+      "name": "Task Assistant Agent",
+      "type": "single"
+    }
+  }
+}

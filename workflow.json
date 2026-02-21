@@ -1,0 +1,48 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Task Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "task_assistant_agent",
+        "type": "Agent",
+        "label": "Task Assistant Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Task Advice Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "task_assistant_agent"
+      },
+      {
+        "source": "task_assistant_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": {
+    "task_assistant_agent": {
+      "agent_id": "69995fe40ab3a50ca2485452",
+      "name": "Task Assistant Agent",
+      "description": "Helps users prioritize tasks, suggests optimal reminder times based on due dates and urgency, assists with breaking down complex tasks into subtasks, and provides productivity tips based on the user's current task list",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  }
+}

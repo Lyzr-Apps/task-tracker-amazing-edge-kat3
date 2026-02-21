@@ -1,0 +1,14 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_id": "69995fe40ab3a50ca2485452",
+  "description": "Helps users prioritize tasks, suggests optimal reminder times based on due dates and urgency, assists with breaking down complex tasks into subtasks, and provides productivity tips based on the user's current task list",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The assistant's response with prioritization advice, reminder suggestions, or productivity tips"
+  }
+}
